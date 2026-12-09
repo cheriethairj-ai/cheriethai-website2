@@ -927,6 +927,7 @@ const therapistHrefs: Record<string, string> = {
   pedro: '/therapists/pedro',
   'grace-kelly': '/therapists/grace-kelly',
   ricardo: '/therapists/ricardo',
+  melissa: '/therapists/melissa',
 }
 
 function PractitionerIndex({ lang }: { lang: 'PT' | 'EN' }) {
